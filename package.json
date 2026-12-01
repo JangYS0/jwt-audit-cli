@@ -25,5 +25,6 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/JangYS0/jwt-audit-cli.git"
-  }
+  },
+  "author": "Yunseok Jang"
 }

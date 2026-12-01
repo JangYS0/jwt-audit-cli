@@ -1,5 +1,7 @@
 # jwt-audit-cli
 
+[![CI](https://github.com/JangYS0/jwt-audit-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/JangYS0/jwt-audit-cli/actions/workflows/ci.yml) ![Node >=18](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-0f172a?style=flat-square) ![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
 Zero-dependency offline Node.js (`>=18`) CLI and module to inspect JWTs locally and flag common authentication footguns without ever pasting production tokens into remote web decoders.
 
 ## What It Checks
