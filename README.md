@@ -27,3 +27,9 @@ npm test
 ## License
 
 MIT
+
+## Specification & Interactive Browser Companion
+
+- **Engineering Benchmark & CLI Guide:** [OIDC JWKS Key Rotation, JWT Claim Auditing & WebAuthn Security Guide](https://jangys0.github.io/guides/zero-trust-har-env-mcp-security/)
+- **100% Client-Side Browser Tool:** [NerdKit JWT Decoder & JWK Thumbprint Inspector](https://global-utils.com/en/jwt-decoder)
+- **All Systems Lab Manuals:** [jangys0.github.io](https://jangys0.github.io/)
